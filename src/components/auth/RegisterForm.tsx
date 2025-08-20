@@ -1,0 +1,1 @@
+// Stub: Registration form component

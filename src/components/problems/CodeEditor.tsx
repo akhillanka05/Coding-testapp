@@ -1,0 +1,1 @@
+// Stub: Code editor component
